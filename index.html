@@ -1,0 +1,160 @@
+<!-- VISIÓN MISIONERA 2026 | Carrusel 9:16 tech -->
+<section class="vm26-reel">
+  <style>
+    .vm26-reel{
+      --a:#ff7a00; --bg:#0b0f14; --card:#0f1620;
+      --line:rgba(255,255,255,.12);
+      --muted:rgba(255,255,255,.75);
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+      color:#fff;
+    }
+    .vm26-wrap{
+      max-width:1120px;margin:20px auto;padding:16px;
+      background:var(--bg);border-radius:22px;
+      border:1px solid rgba(255,255,255,.1);
+      box-shadow:0 18px 60px rgba(0,0,0,.4)
+    }
+    .vm26-head h2{margin:0;font-size:18px}
+    .vm26-head p{margin:6px 0 12px;color:rgba(255,255,255,.6);font-size:13px}
+
+    .vm26-strip{
+      display:grid;grid-auto-flow:column;
+      grid-auto-columns:minmax(230px, 290px);
+      gap:14px;overflow-x:auto;
+      scroll-snap-type:x mandatory;
+      padding-bottom:14px
+    }
+    .vm26-strip::-webkit-scrollbar{height:8px}
+    .vm26-strip::-webkit-scrollbar-thumb{
+      background:var(--a);border-radius:999px
+    }
+
+    .vm26-card{
+      scroll-snap-align:start;
+      aspect-ratio:9/16;min-height:420px;
+      background:var(--card);border-radius:20px;
+      overflow:hidden;position:relative;
+      border:1px solid var(--line);
+      text-decoration:none;color:#fff
+    }
+    .vm26-card img{
+      position:absolute;inset:0;width:100%;height:100%;
+      object-fit:cover;filter:contrast(1.05)
+    }
+    .vm26-overlay{
+      position:absolute;inset:0;
+      background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.9))
+    }
+    .vm26-top{
+      position:absolute;top:12px;left:12px;right:12px;
+      display:flex;justify-content:space-between;font-size:12px
+    }
+    .vm26-tag{
+      background:rgba(0,0,0,.6);padding:6px 10px;
+      border-radius:999px;border:1px solid rgba(255,255,255,.2)
+    }
+    .vm26-chip{
+      background:rgba(255,122,0,.2);padding:6px 10px;
+      border-radius:999px;border:1px solid var(--a)
+    }
+    .vm26-content{
+      position:absolute;bottom:0;padding:14px
+    }
+    .vm26-content h3{margin:0 0 8px;font-size:15px}
+    .vm26-content p{margin:0 0 10px;font-size:12.5px;color:var(--muted)}
+    .vm26-cta{
+      display:flex;justify-content:space-between;
+      align-items:center;font-size:12px
+    }
+    .vm26-cta em{
+      background:var(--a);color:#111;
+      padding:6px 10px;border-radius:999px;
+      font-weight:700;font-style:normal
+    }
+
+    .vm26-footer{
+      display:flex;justify-content:space-between;
+      align-items:center;margin-top:14px;
+      padding-top:12px;border-top:1px solid rgba(255,255,255,.1)
+    }
+    .vm26-footer img{height:26px;opacity:.9}
+    .vm26-sign{font-size:12px;color:rgba(255,255,255,.55)}
+    .vm26-sign a{color:var(--a);text-decoration:none}
+  </style>
+
+  <div class="vm26-wrap">
+    <div class="vm26-head">
+      <h2>Visión Misionera 2026 | Tecnología</h2>
+      <p>Un recorrido visual por los ejes tecnológicos que ya impactan en Misiones.</p>
+    </div>
+
+    <div class="vm26-strip">
+      <!-- INCA BOT -->
+      <a class="vm26-card" href="https://misionesonline.net/2025/12/29/vision-misionera-2026-incabot/" target="_blank">
+        <img src="https://static.misionesonline.news/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-23-at-5.30.42-PM.jpeg">
+        <span class="vm26-overlay"></span>
+        <div class="vm26-top"><span class="vm26-tag">🤖 Educación</span><span class="vm26-chip">INCADE</span></div>
+        <div class="vm26-content">
+          <h3>INCA BOT: autogestión educativa</h3>
+          <p>Tótem interactivo para trámites y asistencia académica.</p>
+          <div class="vm26-cta"><span>Abrir nota</span><em>LEER</em></div>
+        </div>
+      </a>
+
+      <!-- 911 -->
+      <a class="vm26-card" href="https://misionesonline.net/2025/12/22/vision-misionera-2026-centro-911/" target="_blank">
+        <img src="https://static.misionesonline.news/wp-content/uploads/2023/09/Centro-Integral-de-Operaciones-911-1.jpg">
+        <span class="vm26-overlay"></span>
+        <div class="vm26-top"><span class="vm26-tag">📡 Seguridad</span><span class="vm26-chip">911</span></div>
+        <div class="vm26-content">
+          <h3>Centro 911: datos en tiempo real</h3>
+          <p>Coordinación operativa y prevención basada en información.</p>
+          <div class="vm26-cta"><span>Abrir nota</span><em>LEER</em></div>
+        </div>
+      </a>
+
+      <!-- STARLINK -->
+      <a class="vm26-card" href="https://misionesonline.net/2025/12/15/vision-misionera-2026-tecnologia-starlink/" target="_blank">
+        <img src="https://static.misionesonline.news/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-09-at-9.55.24-AM.jpeg">
+        <span class="vm26-overlay"></span>
+        <div class="vm26-top"><span class="vm26-tag">🛰️ Conectividad</span><span class="vm26-chip">Rural</span></div>
+        <div class="vm26-content">
+          <h3>Starlink en parajes</h3>
+          <p>Internet satelital donde la red tradicional no llega.</p>
+          <div class="vm26-cta"><span>Abrir nota</span><em>LEER</em></div>
+        </div>
+      </a>
+
+      <!-- INCENDIOS -->
+      <a class="vm26-card" href="https://misionesonline.net/2025/12/29/vision-misionera-2026-torres-incendios/" target="_blank">
+        <img src="https://static.misionesonline.news/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-29-at-11.01.55-AM.jpeg">
+        <span class="vm26-overlay"></span>
+        <div class="vm26-top"><span class="vm26-tag">🔥 IA + Ambiente</span><span class="vm26-chip">Alertas</span></div>
+        <div class="vm26-content">
+          <h3>Torres con IA contra incendios</h3>
+          <p>Detección temprana para intervenir antes.</p>
+          <div class="vm26-cta"><span>Abrir nota</span><em>LEER</em></div>
+        </div>
+      </a>
+
+      <!-- GUAZÚ -->
+      <a class="vm26-card" href="https://misionesonline.net/2025/12/22/vision-misionera-2026-guazu-app/" target="_blank">
+        <img src="https://static.misionesonline.news/wp-content/uploads/2025/12/App-Guazu-3.jpg">
+        <span class="vm26-overlay"></span>
+        <div class="vm26-top"><span class="vm26-tag">💬 Gestión</span><span class="vm26-chip">Guazú</span></div>
+        <div class="vm26-content">
+          <h3>Guazú: ordenar conversaciones</h3>
+          <p>Centralización, trazabilidad y automatización.</p>
+          <div class="vm26-cta"><span>Abrir nota</span><em>LEER</em></div>
+        </div>
+      </a>
+    </div>
+
+    <div class="vm26-footer">
+      <img src="https://static.misionesonline.news/wp-content/uploads/2025/11/SOLO-OJO.png">
+      <div class="vm26-sign">
+        <a href="https://www.misionesonline.net" target="_blank">www.misionesonline.net</a> – DL
+      </div>
+    </div>
+  </div>
+</section>
